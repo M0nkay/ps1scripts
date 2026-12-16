@@ -1,0 +1,13 @@
+controllo
+cd C:\
+curl.exe -L -o s.zip https://github.com/M0nkay/ps1scripts/archive/refs/heads/main.zip
+Expand-Archive s.zip -DestinationPath C:\script -Force
+cd C:\script\ps1scripts-main
+powershell -ep Bypass -File .\Stato.ps1
+
+correzione
+powershell -ep Bypass -File .\Utenti.ps1
+
+client utente 1
+gpupdate /force
+net use
